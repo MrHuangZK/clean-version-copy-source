@@ -1,6 +1,6 @@
 ---
 name: clean-version-copy
-description: Create a next-version project directory by copying only source files while excluding build artifacts, dependency folders, caches, archives, binaries, logs, and secrets. Use when the user says "创建下一版", "开新版本目录", "复制一个干净版本", or wants to preserve an original directory as read-only while continuing work in a new version folder.
+description: Create a next-version project directory by copying only source files while excluding build artifacts, dependency folders, caches, archives, binaries, logs, and secrets. Use when the user says "李白帮帮我" and wants to preserve an original directory as read-only while continuing work in a new version folder.
 ---
 
 # Clean Version Copy
