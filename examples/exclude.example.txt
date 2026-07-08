@@ -1,0 +1,16 @@
+# One rule per line.
+# Blank lines and comments are ignored.
+
+# Directories
+coverage/
+tmp/
+.cache/
+
+# Files
+*.sqlite
+*.db
+*.7z
+
+# A plain name is treated as both a file name and a directory name.
+private
+
